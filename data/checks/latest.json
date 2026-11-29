@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-28T08:35:19Z",
+ "generated": "2026-11-29T06:59:12Z",
  "latest": {
   "lexwork-kloten-city|switzerland/zurich/kloten/acts": {
-   "attempt": 3,
+   "attempt": 1,
    "audit": {
     "examples": [],
     "match_neither": 0,
@@ -23,14 +23,14 @@
     "repo": 92,
     "source_in_scope": 92
    },
-   "check_id": "ch-lexwork-kloten-city-20261128T083135Z",
+   "check_id": "ch-lexwork-kloten-city-20261129T065515Z",
    "commits": null,
    "corpus": "switzerland/zurich/kloten/acts",
    "error": null,
-   "finished": "2026-11-28T08:32:21Z",
+   "finished": "2026-11-29T06:55:56Z",
    "flags": [
     {
-     "detail": "1 of 28 texts differ from the source",
+     "detail": "1 of 21 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
@@ -42,7 +42,7 @@
     "changed": [],
     "removed": []
    },
-   "requests": 43,
+   "requests": 38,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -52,7 +52,7 @@
    },
    "snapshot": "93 entries, 93 in force (kloten.tlex.ch)",
    "source": "lexwork-kloten-city",
-   "started": "2026-11-28T08:31:35Z",
+   "started": "2026-11-29T06:55:15Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -75,7 +75,7 @@
     "not_compared_why": null,
     "ok": false,
     "swept": 15,
-    "versions_checked": 28,
+    "versions_checked": 21,
     "versions_differ": 1
    }
   }
