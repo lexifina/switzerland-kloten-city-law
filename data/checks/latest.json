@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T06:25:41Z",
+ "generated": "2026-12-04T06:29:58Z",
  "latest": {
   "lexwork-kloten-city|switzerland/zurich/kloten/acts": {
    "attempt": 1,
@@ -13,7 +13,7 @@
     "unreadable": 0
    },
    "census": {
-    "checked": 15,
+    "checked": 14,
     "current": 92,
     "gone": 0,
     "held": 92,
@@ -23,26 +23,26 @@
     "repo": 92,
     "source_in_scope": 92
    },
-   "check_id": "ch-lexwork-kloten-city-20261203T062214Z",
+   "check_id": "ch-lexwork-kloten-city-20261204T062629Z",
    "commits": null,
    "corpus": "switzerland/zurich/kloten/acts",
    "error": null,
-   "finished": "2026-12-03T06:22:42Z",
+   "finished": "2026-12-04T06:27:06Z",
    "flags": [
     {
-     "detail": "1 of 23 texts differ from the source",
+     "detail": "1 of 29 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
    "gap": 0,
-   "note": "kloten.tlex.ch: index of 93 acts (93 in force); held 92; 0 in force and in scope not held yet, 1 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 15 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
+   "note": "kloten.tlex.ch: index of 93 acts (93 in force); held 92; 0 in force and in scope not held yet, 1 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 14 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 23,
+   "requests": 22,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -52,7 +52,7 @@
    },
    "snapshot": "93 entries, 93 in force (kloten.tlex.ch)",
    "source": "lexwork-kloten-city",
-   "started": "2026-12-03T06:22:14Z",
+   "started": "2026-12-04T06:26:29Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -70,12 +70,12 @@
      "6.4-1.12 (6-4-1-12): 2023-03-01, 2024-01-01"
     ],
     "held": 92,
-    "method": "each act compared this check (15 of 92: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from kloten.tlex.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
+    "method": "each act compared this check (14 of 92: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from kloten.tlex.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
     "not_compared": {},
     "not_compared_why": null,
     "ok": false,
-    "swept": 15,
-    "versions_checked": 23,
+    "swept": 14,
+    "versions_checked": 29,
     "versions_differ": 1
    }
   }
