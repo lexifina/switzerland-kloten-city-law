@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Kloten: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-04 06:27 UTC, Kloten: Systematische Sammlung (kloten.tlex.ch): 22 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 0 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
+**Letzte Prüfung:** 2026-12-05 06:20 UTC, Kloten: Systematische Sammlung (kloten.tlex.ch): 23 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 0 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Kloten: Systematische Sammlung (kloten.tlex.ch)](https://kloten.tlex.ch/) | `<act>/` | täglich | 2026-12-04 06:27 UTC | keine Änderung | beobachtet |
+| [Kloten: Systematische Sammlung (kloten.tlex.ch)](https://kloten.tlex.ch/) | `<act>/` | täglich | 2026-12-05 06:20 UTC | keine Änderung | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-05 06:20](checks/2026-12.md#ch-lexwork-kloten-city-20261205t062006z) | lexwork-kloten-city | 23 | 0 | 0 | 0 | 0 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-04 06:26](checks/2026-12.md#ch-lexwork-kloten-city-20261204t062629z) | lexwork-kloten-city | 22 | 0 | 0 | 0 | 0 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-03 06:22](checks/2026-12.md#ch-lexwork-kloten-city-20261203t062214z) | lexwork-kloten-city | 23 | 0 | 0 | 0 | 0 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-02 06:32](checks/2026-12.md#ch-lexwork-kloten-city-20261202t063205z) | lexwork-kloten-city | 23 | 0 | 0 | 0 | 0 (0) | keine Änderung `verify-differ` | — |
