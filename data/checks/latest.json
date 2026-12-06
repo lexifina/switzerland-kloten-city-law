@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T06:23:30Z",
+ "generated": "2026-12-06T06:33:05Z",
  "latest": {
   "lexwork-kloten-city|switzerland/zurich/kloten/acts": {
    "attempt": 1,
@@ -23,14 +23,14 @@
     "repo": 92,
     "source_in_scope": 92
    },
-   "check_id": "ch-lexwork-kloten-city-20261205T062006Z",
+   "check_id": "ch-lexwork-kloten-city-20261206T062948Z",
    "commits": null,
    "corpus": "switzerland/zurich/kloten/acts",
    "error": null,
-   "finished": "2026-12-05T06:20:36Z",
+   "finished": "2026-12-06T06:30:17Z",
    "flags": [
     {
-     "detail": "1 of 23 texts differ from the source",
+     "detail": "1 of 24 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
@@ -52,7 +52,7 @@
    },
    "snapshot": "93 entries, 93 in force (kloten.tlex.ch)",
    "source": "lexwork-kloten-city",
-   "started": "2026-12-05T06:20:06Z",
+   "started": "2026-12-06T06:29:48Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -75,7 +75,7 @@
     "not_compared_why": null,
     "ok": false,
     "swept": 15,
-    "versions_checked": 23,
+    "versions_checked": 24,
     "versions_differ": 1
    }
   }
