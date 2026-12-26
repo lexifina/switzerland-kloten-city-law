@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-22T15:09:56Z",
+ "generated": "2026-12-26T21:27:27Z",
  "latest": {
   "lexwork-kloten-city|switzerland/zurich/kloten/acts": {
-   "attempt": 9,
+   "attempt": 1,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-kloten-city-20261222T150803Z",
+   "check_id": "ch-lexwork-kloten-city-20261226T212538Z",
    "commits": null,
    "corpus": "switzerland/zurich/kloten/acts",
    "error": "RuntimeError: switzerland-kloten-city-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-22T15:08:04Z",
+   "finished": "2026-12-26T21:25:39Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-kloten-city",
-   "started": "2026-12-22T15:08:03Z",
+   "started": "2026-12-26T21:25:38Z",
    "unexplained": 0,
    "verify": null
   }

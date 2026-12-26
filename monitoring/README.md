@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Kloten: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-22 15:08 UTC, Kloten: Systematische Sammlung (kloten.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-26 21:25 UTC, Kloten: Systematische Sammlung (kloten.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,9 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:25](checks/2026-12.md#ch-lexwork-kloten-city-20261226t212538z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-23 08:10](checks/2026-12.md#ch-lexwork-kloten-city-20261223t081022z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-23 05:20](checks/2026-12.md#ch-lexwork-kloten-city-20261223t052057z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 15:08](checks/2026-12.md#ch-lexwork-kloten-city-20261222t150803z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 14:10](checks/2026-12.md#ch-lexwork-kloten-city-20261222t141037z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 13:10](checks/2026-12.md#ch-lexwork-kloten-city-20261222t131016z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
@@ -124,9 +127,6 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 | [2026-11-28 07:12](checks/2026-11.md#ch-lexwork-kloten-city-20261128t071225z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-11-28 06:43](checks/2026-11.md#ch-lexwork-kloten-city-20261128t064307z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-11-27 07:09](checks/2026-11.md#ch-lexwork-kloten-city-20261127t070900z) | lexwork-kloten-city | 48 | 0 | 0 | 0 | 0 (0) | keine Änderung `verify-differ` | — |
-| [2026-11-26 07:14](checks/2026-11.md#ch-lexwork-kloten-city-20261126t071435z) | lexwork-kloten-city | 42 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
-| [2026-11-25 08:23](checks/2026-11.md#ch-lexwork-kloten-city-20261125t082313z) | lexwork-kloten-city | 39 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
-| [2026-11-24 12:46](checks/2026-11.md#ch-lexwork-kloten-city-20261124t124628z) | lexwork-kloten-city | 53 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
 
 ## Selbst prüfen
 
