@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Kloten only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-26 21:25 UTC, Kloten: systematic collection (kloten.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-29 15:07 UTC, Kloten: systematic collection (kloten.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,14 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-29 15:07](checks/2026-12.md#ch-lexwork-kloten-city-20261229t150740z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 14:07](checks/2026-12.md#ch-lexwork-kloten-city-20261229t140747z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 13:07](checks/2026-12.md#ch-lexwork-kloten-city-20261229t130745z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 12:09](checks/2026-12.md#ch-lexwork-kloten-city-20261229t120916z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 11:07](checks/2026-12.md#ch-lexwork-kloten-city-20261229t110747z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 10:07](checks/2026-12.md#ch-lexwork-kloten-city-20261229t100742z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 08:09](checks/2026-12.md#ch-lexwork-kloten-city-20261229t080908z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 05:21](checks/2026-12.md#ch-lexwork-kloten-city-20261229t052123z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-26 21:25](checks/2026-12.md#ch-lexwork-kloten-city-20261226t212538z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 08:10](checks/2026-12.md#ch-lexwork-kloten-city-20261223t081022z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 05:20](checks/2026-12.md#ch-lexwork-kloten-city-20261223t052057z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -122,11 +130,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-02 06:32](checks/2026-12.md#ch-lexwork-kloten-city-20261202t063205z) | lexwork-kloten-city | 23 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
 | [2026-12-01 06:59](checks/2026-12.md#ch-lexwork-kloten-city-20261201t065901z) | lexwork-kloten-city | 23 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
 | [2026-11-30 07:01](checks/2026-11.md#ch-lexwork-kloten-city-20261130t070107z) | lexwork-kloten-city | 37 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
-| [2026-11-29 06:55](checks/2026-11.md#ch-lexwork-kloten-city-20261129t065515z) | lexwork-kloten-city | 38 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
-| [2026-11-28 08:31](checks/2026-11.md#ch-lexwork-kloten-city-20261128t083135z) | lexwork-kloten-city | 43 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
-| [2026-11-28 07:12](checks/2026-11.md#ch-lexwork-kloten-city-20261128t071225z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
-| [2026-11-28 06:43](checks/2026-11.md#ch-lexwork-kloten-city-20261128t064307z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
-| [2026-11-27 07:09](checks/2026-11.md#ch-lexwork-kloten-city-20261127t070900z) | lexwork-kloten-city | 48 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
 
 ## Check it yourself
 
