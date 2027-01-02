@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Kloten only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-29 15:07 UTC, Kloten: systematic collection (kloten.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2027-01-02 15:07 UTC, Kloten: systematic collection (kloten.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,24 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 15:07](checks/2027-01.md#ch-lexwork-kloten-city-20270102t150755z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 14:08](checks/2027-01.md#ch-lexwork-kloten-city-20270102t140824z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 13:07](checks/2027-01.md#ch-lexwork-kloten-city-20270102t130734z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 12:09](checks/2027-01.md#ch-lexwork-kloten-city-20270102t120936z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 11:06](checks/2027-01.md#ch-lexwork-kloten-city-20270102t110658z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 10:07](checks/2027-01.md#ch-lexwork-kloten-city-20270102t100705z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 08:08](checks/2027-01.md#ch-lexwork-kloten-city-20270102t080820z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 05:01](checks/2027-01.md#ch-lexwork-kloten-city-20270102t050104z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 14:08](checks/2027-01.md#ch-lexwork-kloten-city-20270101t140859z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 13:08](checks/2027-01.md#ch-lexwork-kloten-city-20270101t130813z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 12:07](checks/2027-01.md#ch-lexwork-kloten-city-20270101t120747z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 11:07](checks/2027-01.md#ch-lexwork-kloten-city-20270101t110743z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 10:07](checks/2027-01.md#ch-lexwork-kloten-city-20270101t100748z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 09:07](checks/2027-01.md#ch-lexwork-kloten-city-20270101t090755z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 08:07](checks/2027-01.md#ch-lexwork-kloten-city-20270101t080750z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 05:20](checks/2027-01.md#ch-lexwork-kloten-city-20270101t052010z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-31 11:10](checks/2026-12.md#ch-lexwork-kloten-city-20261231t111052z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-31 05:17](checks/2026-12.md#ch-lexwork-kloten-city-20261231t051755z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 15:07](checks/2026-12.md#ch-lexwork-kloten-city-20261229t150740z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 14:07](checks/2026-12.md#ch-lexwork-kloten-city-20261229t140747z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 13:07](checks/2026-12.md#ch-lexwork-kloten-city-20261229t130745z) | lexwork-kloten-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -126,10 +144,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-06 06:29](checks/2026-12.md#ch-lexwork-kloten-city-20261206t062948z) | lexwork-kloten-city | 23 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
 | [2026-12-05 06:20](checks/2026-12.md#ch-lexwork-kloten-city-20261205t062006z) | lexwork-kloten-city | 23 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
 | [2026-12-04 06:26](checks/2026-12.md#ch-lexwork-kloten-city-20261204t062629z) | lexwork-kloten-city | 22 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
-| [2026-12-03 06:22](checks/2026-12.md#ch-lexwork-kloten-city-20261203t062214z) | lexwork-kloten-city | 23 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
-| [2026-12-02 06:32](checks/2026-12.md#ch-lexwork-kloten-city-20261202t063205z) | lexwork-kloten-city | 23 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
-| [2026-12-01 06:59](checks/2026-12.md#ch-lexwork-kloten-city-20261201t065901z) | lexwork-kloten-city | 23 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
-| [2026-11-30 07:01](checks/2026-11.md#ch-lexwork-kloten-city-20261130t070107z) | lexwork-kloten-city | 37 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
 
 ## Check it yourself
 
